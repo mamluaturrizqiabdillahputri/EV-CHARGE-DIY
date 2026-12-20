@@ -519,5 +519,7 @@ body {
 /* RESPONSIVE */
 
 @media (max-width: 991px) {
-    .hero-section {
-        padding: 60px
+  .hero-section {
+    padding: 60px;
+  }
+}
